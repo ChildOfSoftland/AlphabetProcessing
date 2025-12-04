@@ -133,7 +133,7 @@
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(217, 32);
             this.label4.TabIndex = 7;
-            this.label4.Text = "Энтрапия букв:";
+            this.label4.Text = "Энтропия букв:";
             // 
             // label5
             // 
@@ -160,7 +160,7 @@
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(487, 32);
             this.label6.TabIndex = 10;
-            this.label6.Text = "Энтария двухбуквенных сочетаний:";
+            this.label6.Text = "Энтропия двубуквенных сочетаний:";
             // 
             // label7
             // 
@@ -204,7 +204,7 @@
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(194, 32);
             this.label10.TabIndex = 15;
-            this.label10.Text = "Длинна кода:";
+            this.label10.Text = "Длина кода:";
             // 
             // label11
             // 
