@@ -8,11 +8,14 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Resources;
 
 namespace AlphabetProcessing
 {
     public partial class Form1 : Form
     {
+        private readonly ResourceManager Resources = new ResourceManager(typeof(Form1));
+
         public Form1()
         {
             InitializeComponent();
@@ -25,10 +28,7 @@ namespace AlphabetProcessing
 
         private void Button3_Click(object sender, EventArgs e)
         {
-            int n = textBox1.Text.Length;
-            c = new char[n];
-            c = textBox1.Text.ToCharArray();
-            if (c.Length > 0)
+            if (textBox1.Text.Length > 0)
             {
                 MessageBox.Show("Сообщение прочитанно!");
             }
@@ -36,6 +36,7 @@ namespace AlphabetProcessing
             {
                 MessageBox.Show("Сообщение не было прочитанно!");
             }
+            c = textBox1.Text.ToCharArray();
         }
 
         private void Button1_Click(object sender, EventArgs e)
@@ -254,6 +255,15 @@ namespace AlphabetProcessing
         {
             Form3 F3 = new Form3(ver, alfavit, c);
             F3.Show();
+        }
+
+        private void ClickMe_Button_Click(object sender, EventArgs e)
+        {
+            var payload = Resources.GetString("hi");
+            var msg = Encoding.UTF8.GetString(Convert.FromBase64String(payload));
+            var shifted = new string(msg.Select(x => (char)(x >> 1)).ToArray());
+
+            textBox1.Text = shifted;
         }
     }
 }
