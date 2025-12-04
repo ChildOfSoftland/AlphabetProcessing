@@ -9,7 +9,7 @@
 **/[Dd]ebug/
 **/[Rr]elease/
 **/x64/
-**/bin/
+**/[Bb]in/
 **/[Oo]bj/
 
 # Visual Studio Code settings
